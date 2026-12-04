@@ -1,10 +1,12 @@
 {
   "exercise": "hollow_body",
-  "algorithm": "svm_rbf",
+  "algorithm": "extra_trees",
   "best_hyperparameters": {
-    "classifier__gamma": "scale",
-    "classifier__class_weight": "balanced",
-    "classifier__C": 0.5
+    "classifier__n_estimators": 250,
+    "classifier__min_samples_leaf": 1,
+    "classifier__max_features": "sqrt",
+    "classifier__max_depth": 3,
+    "classifier__class_weight": "balanced"
   },
   "features": [
     "shoulder_hip_knee_angle_mean",
@@ -59,22 +61,22 @@
   "target": "label",
   "positive_class_for_metrics": "incorrect",
   "metrics": {
-    "accuracy": 0.838548951048951,
-    "balanced_accuracy": 0.8096848739495798,
-    "precision_incorrect": 0.8684615384615384,
-    "recall_incorrect": 0.8949999999999999,
-    "f1_incorrect": 0.87311004784689,
-    "f1_macro": 0.8012436686120896,
-    "roc_auc": 0.8498085901027078,
-    "average_precision": 0.9181875655208991,
-    "accuracy_std": 0.19717197178237691,
-    "balanced_accuracy_std": 0.28798866524926675,
-    "precision_incorrect_std": 0.142005917036484,
-    "recall_incorrect_std": 0.17356554957709783,
-    "f1_incorrect_std": 0.13311479079221933,
-    "f1_macro_std": 0.26782705538737306,
-    "roc_auc_std": 0.14916051903040953,
-    "average_precision_std": 0.07817466849753493
+    "accuracy": 0.8547104247104247,
+    "balanced_accuracy": 0.8775219298245613,
+    "precision_incorrect": 0.9566563467492261,
+    "recall_incorrect": 0.8175438596491228,
+    "f1_incorrect": 0.864444218654745,
+    "f1_macro": 0.8512076165737493,
+    "roc_auc": 0.9515085061137694,
+    "average_precision": 0.9730327918750541,
+    "accuracy_std": 0.12780593804518148,
+    "balanced_accuracy_std": 0.09410387605723285,
+    "precision_incorrect_std": 0.068915880153412,
+    "recall_incorrect_std": 0.21159325059020326,
+    "f1_incorrect_std": 0.13340007310288274,
+    "f1_macro_std": 0.12561762728303544,
+    "roc_auc_std": 0.0451293804680562,
+    "average_precision_std": 0.027010180932119012
   },
   "cross_validation": {
     "strategy": "Nested StratifiedGroupKFold",
@@ -83,13 +85,12 @@
     "group_column": "participant_id",
     "seed": 42
   },
-  "samples": 78,
-  "participants": 9,
+  "samples": 153,
+  "participants": 20,
   "provisional_selection": true,
   "selection_limitations": [
-    "Solo 9 participantes; el umbral operativo es 12.",
-    "5 participantes aparecen con una sola clase."
+    "13 participantes aparecen con una sola clase."
   ],
-  "final_fit_group_cv_macro_f1": 0.8317198590882802,
-  "scaling_applied": true
+  "final_fit_group_cv_macro_f1": 0.8652002905664233,
+  "scaling_applied": false
 }

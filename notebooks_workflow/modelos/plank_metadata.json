@@ -1,10 +1,12 @@
 {
   "exercise": "plank",
-  "algorithm": "svm_rbf",
+  "algorithm": "hist_gradient_boosting",
   "best_hyperparameters": {
-    "classifier__gamma": 0.01,
-    "classifier__class_weight": null,
-    "classifier__C": 5.0
+    "classifier__max_leaf_nodes": 7,
+    "classifier__max_iter": 50,
+    "classifier__learning_rate": 0.03,
+    "classifier__l2_regularization": 2.0,
+    "classifier__class_weight": null
   },
   "features": [
     "shoulder_hip_ankle_angle_mean",
@@ -59,22 +61,22 @@
   "target": "label",
   "positive_class_for_metrics": "incorrect",
   "metrics": {
-    "accuracy": 0.8207792207792208,
-    "balanced_accuracy": 0.8344444444444445,
-    "precision_incorrect": 1.0,
-    "recall_incorrect": 0.6688888888888889,
-    "f1_incorrect": 0.7725506072874494,
-    "f1_macro": 0.8051641925326134,
-    "roc_auc": 0.8911111111111112,
-    "average_precision": 0.9304856254856254,
-    "accuracy_std": 0.14726093083610745,
-    "balanced_accuracy_std": 0.1427464297622765,
-    "precision_incorrect_std": 0.0,
-    "recall_incorrect_std": 0.285492859524553,
-    "f1_incorrect_std": 0.2133265958330049,
-    "f1_macro_std": 0.15958670001892197,
-    "roc_auc_std": 0.08410292782736999,
-    "average_precision_std": 0.06477521630127993
+    "accuracy": 0.7916353276353276,
+    "balanced_accuracy": 0.7825047501518091,
+    "precision_incorrect": 0.8114574898785426,
+    "recall_incorrect": 0.8617927170868347,
+    "f1_incorrect": 0.8225466487535453,
+    "f1_macro": 0.7783539982885661,
+    "roc_auc": 0.8979845644551526,
+    "average_precision": 0.9254965976592728,
+    "accuracy_std": 0.0653181284340528,
+    "balanced_accuracy_std": 0.06957273117643543,
+    "precision_incorrect_std": 0.11469631975437033,
+    "recall_incorrect_std": 0.14018531846988763,
+    "f1_incorrect_std": 0.06017380415627762,
+    "f1_macro_std": 0.07263186734977921,
+    "roc_auc_std": 0.08411801886623256,
+    "average_precision_std": 0.05824665749323554
   },
   "cross_validation": {
     "strategy": "Nested StratifiedGroupKFold",
@@ -83,12 +85,12 @@
     "group_column": "participant_id",
     "seed": 42
   },
-  "samples": 56,
-  "participants": 12,
+  "samples": 133,
+  "participants": 29,
   "provisional_selection": true,
   "selection_limitations": [
-    "5 participantes aparecen con una sola clase."
+    "18 participantes aparecen con una sola clase."
   ],
-  "final_fit_group_cv_macro_f1": 0.8019374193058404,
-  "scaling_applied": true
+  "final_fit_group_cv_macro_f1": 0.788984401782385,
+  "scaling_applied": false
 }
